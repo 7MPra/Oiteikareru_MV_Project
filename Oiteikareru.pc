@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PublicChannels>
+  <Channel Name="2DDistortion" Type="Float32 [Primitive]" />
+  <Channel Name="2DScroll" Type="Float32 [Primitive]" />
+  <Channel Name="2DScrollLong" Type="Float32 [Primitive]" />
+  <Channel Name="2DTextBroke" Type="Float32 [Primitive]" />
+  <Channel Name="2DTextEdge" Type="Integer32 [Primitive]" />
+  <Channel Name="3DActive" Type="Integer32 [Primitive]" />
+  <Channel Name="ActiveGlitch" Type="Integer32 [Primitive]" />
+  <Channel Name="AnchorIndex" Type="Integer32 [Primitive]" />
+  <Channel Name="BGBrightness" Type="Float32 [Primitive]" />
+  <Channel Name="CameraFOV" Type="Float32 [Primitive]" />
+  <Channel Name="CameraPush" Type="Float32 [Primitive]" />
+  <Channel Name="CharaBrightness" Type="Float32 [Primitive]" />
+  <Channel Name="CreditBrightness" Type="Float32 [Primitive]" />
+  <Channel Name="EdgeRadius" Type="Float32 [Primitive]" />
+  <Channel Name="FirstBoost" Type="Float32 [Primitive]" />
+  <Channel Name="FirstBuildUp" Type="Float32 [Primitive]" />
+  <Channel Name="FirstScroll" Type="Float32 [Primitive]" />
+  <Channel Name="IndexedAnchor" Type="Float32 [Primitive]" />
+  <Channel Name="Invert" Type="Float32 [Primitive]" />
+  <Channel Name="MasterBrightness" Type="Float32 [Primitive]" />
+  <Channel Name="NoiseAnchorIndex" Type="Integer32 [Primitive]" />
+  <Channel Name="NoiseIndexedAnchor" Type="Float32 [Primitive]" />
+  <Channel Name="NoiseOffsetFader" Type="Float32 [Primitive]" />
+  <Channel Name="NoiseOffsetIndex" Type="Integer32 [Primitive]" />
+  <Channel Name="SwapPush" Type="Integer32 [Primitive]" />
+  <Channel Name="TextPlaceZ" Type="Float32 [Primitive]" />
+  <Channel Name="TextureBrightness" Type="Float32 [Primitive]" />
+  <Channel Name="TunnelSize" Type="Float32 [Primitive]" />
+  <Channel Name="VerticalSwipe" Type="Float32 [Primitive]" />
+</PublicChannels>
